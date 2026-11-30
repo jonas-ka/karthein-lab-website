@@ -748,7 +748,7 @@
    "doi": "10.1103/dhbh-12sc",
    "url": null,
    "notes": [],
-   "citations": 4,
+   "citations": 5,
    "inspire_id": 2967345,
    "n": 19
   },
@@ -823,7 +823,7 @@
    "doi": "10.1088/1361-6633/ad1e39",
    "url": null,
    "notes": [],
-   "citations": 87,
+   "citations": 88,
    "inspire_id": 2629753,
    "n": 14
   },
@@ -838,7 +838,7 @@
    "doi": "10.1103/physrevlett.131.022502",
    "url": null,
    "notes": [],
-   "citations": 24,
+   "citations": 25,
    "inspire_id": 2665711,
    "n": 13
   },
@@ -853,7 +853,7 @@
    "doi": "10.1016/j.astropartphys.2022.102686",
    "url": null,
    "notes": [],
-   "citations": 22,
+   "citations": 23,
    "inspire_id": 1829257,
    "n": 12
   },
@@ -1877,7 +1877,7 @@
  "updated": "November 2026",
  "stats": {
   "publications": 26,
-  "citations": 476,
+  "citations": 480,
   "presentations": 64,
   "invited": 33
  }
