@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T16:07:07+00:00",
+  "generated": "2026-11-30T17:03:34+00:00",
   "source": "https://inspirehep.net/authors/1819057",
   "papers": [
     {
@@ -810,7 +810,7 @@
       "doi": "10.1103/dhbh-12sc",
       "arxiv": "2509.05538",
       "arxivCategory": "nucl-ex",
-      "citations": 4,
+      "citations": 5,
       "kind": "article",
       "texkey": "Lunney:2025amw",
       "inspire": "https://inspirehep.net/literature/2967345"
@@ -1521,7 +1521,7 @@
       "doi": "10.1088/1361-6633/ad1e39",
       "arxiv": "2302.02165",
       "arxivCategory": "nucl-ex",
-      "citations": 87,
+      "citations": 88,
       "kind": "article",
       "texkey": "Arrowsmith-Kron:2023hcr",
       "inspire": "https://inspirehep.net/literature/2629753"
@@ -1616,7 +1616,7 @@
       "doi": "10.1103/PhysRevLett.131.022502",
       "arxiv": "2306.02033",
       "arxivCategory": "nucl-ex",
-      "citations": 24,
+      "citations": 25,
       "kind": "article",
       "texkey": "Nies:2023bha",
       "inspire": "https://inspirehep.net/literature/2665711"
@@ -1727,7 +1727,7 @@
       "doi": "10.1016/j.astropartphys.2022.102686",
       "arxiv": "2011.05107",
       "arxivCategory": "physics.ins-det",
-      "citations": 22,
+      "citations": 23,
       "kind": "article",
       "texkey": "KATRIN:2020zld",
       "inspire": "https://inspirehep.net/literature/1829257"
