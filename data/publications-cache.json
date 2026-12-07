@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T17:03:34+00:00",
+  "generated": "2026-12-07T17:11:19+00:00",
   "source": "https://inspirehep.net/authors/1819057",
   "papers": [
     {
@@ -389,7 +389,7 @@
       "doi": "10.1103/fbf3-nry6",
       "arxiv": "",
       "arxivCategory": "",
-      "citations": 0,
+      "citations": 1,
       "kind": "article",
       "texkey": "Giesel:2026sip",
       "inspire": "https://inspirehep.net/literature/3135962"
@@ -1072,7 +1072,7 @@
       "doi": "10.1038/s41567-024-02612-y",
       "arxiv": "2310.15093",
       "arxivCategory": "nucl-ex",
-      "citations": 45,
+      "citations": 46,
       "kind": "article",
       "texkey": "Karthein:2023ric",
       "inspire": "https://inspirehep.net/literature/2713633"
@@ -1521,7 +1521,7 @@
       "doi": "10.1088/1361-6633/ad1e39",
       "arxiv": "2302.02165",
       "arxivCategory": "nucl-ex",
-      "citations": 88,
+      "citations": 89,
       "kind": "article",
       "texkey": "Arrowsmith-Kron:2023hcr",
       "inspire": "https://inspirehep.net/literature/2629753"
@@ -1893,7 +1893,7 @@
       "doi": "10.1038/s41567-021-01326-9",
       "arxiv": "2109.10673",
       "arxivCategory": "nucl-ex",
-      "citations": 61,
+      "citations": 62,
       "kind": "article",
       "texkey": "Mougeot:2021hvr",
       "inspire": "https://inspirehep.net/literature/1925450"
@@ -2111,7 +2111,7 @@
       "doi": "10.1103/PhysRevLett.124.092502",
       "arxiv": "2001.05075",
       "arxivCategory": "nucl-ex",
-      "citations": 50,
+      "citations": 51,
       "kind": "article",
       "texkey": "Manea:2020wlw",
       "inspire": "https://inspirehep.net/literature/1775726"
