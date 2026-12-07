@@ -703,7 +703,7 @@
    "doi": "10.1103/fbf3-nry6",
    "url": null,
    "notes": [],
-   "citations": 0,
+   "citations": 1,
    "inspire_id": 3135962,
    "n": 22
   },
@@ -778,7 +778,7 @@
    "doi": "10.1038/s41567-024-02612-y",
    "url": null,
    "notes": [],
-   "citations": 45,
+   "citations": 46,
    "inspire_id": 2713633,
    "n": 17
   },
@@ -823,7 +823,7 @@
    "doi": "10.1088/1361-6633/ad1e39",
    "url": null,
    "notes": [],
-   "citations": 88,
+   "citations": 89,
    "inspire_id": 2629753,
    "n": 14
   },
@@ -947,7 +947,7 @@
    "notes": [
     "VM and JK share first authorship for equal contributions."
    ],
-   "citations": 50,
+   "citations": 51,
    "inspire_id": 1775726,
    "n": 7
   },
@@ -1889,7 +1889,7 @@
  "updated": "December 2026",
  "stats": {
   "publications": 26,
-  "citations": 480,
+  "citations": 484,
   "presentations": 65,
   "invited": 35
  }
