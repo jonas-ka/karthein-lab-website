@@ -60,18 +60,6 @@
       "title": "Undergraduate students",
       "members": [
         {
-          "name": "Gabe Daniels",
-          "photo": "assets/img/people/gabe-daniels.webp",
-          "email": "gdaniels25@tamu.edu",
-          "project": "Th α-spectroscopy"
-        },
-        {
-          "name": "Riddhi Chhabra",
-          "photo": "assets/img/people/riddhi-chhabra.webp",
-          "email": "riddhic@tamu.edu",
-          "project": "Wavelength meter"
-        },
-        {
           "name": "Anna Goodson",
           "photo": "assets/img/people/anna-goodson.webp",
           "email": "agoodson2164@tamu.edu",
@@ -82,6 +70,12 @@
           "photo": "assets/img/people/shreya-kulkarni.webp",
           "email": "shreyameya05@tamu.edu",
           "project": "MRTOF-MS"
+        },
+        {
+          "name": "Huy “Henry” Nguyen",
+          "photo": "assets/img/people/henry-nguyen.webp",
+          "email": "hhuynguyen2210@tamu.edu",
+          "project": "ML simulation emulator, TTL-to-fiber adapters, warning light"
         }
       ]
     },
@@ -152,6 +146,11 @@
       "year": "2025-2026",
       "name": "Lakentrie \"Gabe\" Daniels, B.Sc.",
       "next": "Data science in industry"
+    },
+    {
+      "year": "2025-2026",
+      "name": "Riddhi Chhabra",
+      "next": ""
     },
     {
       "year": "2025",
