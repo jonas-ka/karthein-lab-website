@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:11:19+00:00",
+  "generated": "2026-12-14T22:52:56+00:00",
   "source": "https://inspirehep.net/authors/1819057",
   "papers": [
     {
@@ -711,7 +711,7 @@
       "doi": "10.1103/wbdx-k3cd",
       "arxiv": "2504.17060",
       "arxivCategory": "nucl-ex",
-      "citations": 24,
+      "citations": 25,
       "kind": "article",
       "texkey": "Gustafsson:2025xpd",
       "inspire": "https://inspirehep.net/literature/2915255"
@@ -1072,7 +1072,7 @@
       "doi": "10.1038/s41567-024-02612-y",
       "arxiv": "2310.15093",
       "arxivCategory": "nucl-ex",
-      "citations": 46,
+      "citations": 47,
       "kind": "article",
       "texkey": "Karthein:2023ric",
       "inspire": "https://inspirehep.net/literature/2713633"
@@ -2214,7 +2214,7 @@
       "issue": "",
       "pages": "",
       "year": 2020,
-      "doi": "10.11588/heidok.00028325",
+      "doi": "",
       "arxiv": "",
       "arxivCategory": "",
       "citations": 0,
