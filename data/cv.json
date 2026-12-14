@@ -733,7 +733,7 @@
    "doi": "10.1103/wbdx-k3cd",
    "url": null,
    "notes": [],
-   "citations": 24,
+   "citations": 25,
    "inspire_id": 2915255,
    "n": 20
   },
@@ -778,7 +778,7 @@
    "doi": "10.1038/s41567-024-02612-y",
    "url": null,
    "notes": [],
-   "citations": 46,
+   "citations": 47,
    "inspire_id": 2713633,
    "n": 17
   },
@@ -870,7 +870,7 @@
    "notes": [
     "MM, DA, and JK share first authorship for equal contributions."
    ],
-   "citations": 61,
+   "citations": 62,
    "inspire_id": 1925450,
    "n": 11
   },
@@ -897,7 +897,7 @@
    "ref": "Heidelberg University (2020)",
    "highlight": null,
    "arxiv": null,
-   "doi": "10.11588/heidok.00028325",
+   "doi": "10.17181/cern.f9ze.om6x",
    "url": null,
    "notes": [],
    "citations": 0,
@@ -1889,7 +1889,7 @@
  "updated": "December 2026",
  "stats": {
   "publications": 26,
-  "citations": 484,
+  "citations": 487,
   "presentations": 65,
   "invited": 35
  }
